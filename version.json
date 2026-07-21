@@ -1,9 +1,13 @@
 {
   "version": "1.0.0",
-  "changelog": "អាប់ដេតថ្មី! (New Update) 🤖 ជួសជុលមុខងារ AI Fix DX គាំង, 🔄 បន្ថែមវគ្គចុចស្វ័យប្រវត្តិដល់កន្លែងជ្រើសយកខែតែម្ដង!!!",
+  "changelog": "អាប់ដេតថ្មី! (New Update)",
   "urls": {
     "app_core.cp312-win_amd64.pyd": "https://raw.githubusercontent.com/lysenghong/Auto-SUNO-by-SENGHONG/main/app_core.cp312-win_amd64.pyd",
     "auto_update.cp312-win_amd64.pyd": "https://raw.githubusercontent.com/lysenghong/Auto-SUNO-by-SENGHONG/main/auto_update.cp312-win_amd64.pyd",
     "license.cp312-win_amd64.pyd": "https://raw.githubusercontent.com/lysenghong/Auto-SUNO-by-SENGHONG/main/license.cp312-win_amd64.pyd"
+  },
+  "lib_urls": {
+    "pyperclip.zip": "https://raw.github.../pyperclip.zip"
   }
 }
+
