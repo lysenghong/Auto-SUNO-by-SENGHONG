@@ -1,13 +1,15 @@
 {
   "version": "1.0.0",
-  "changelog": "អាប់ដេតថ្មី! (New Update)",
+  "changelog": "អាប់ដេតថ្មី! (New Update) បន្ថែមមុខងារថ្មីៗ និងជួសជុលបញ្ហាមួយចំនួន!",
   "urls": {
-    "app_core.cp312-win_amd64.pyd": "https://raw.githubusercontent.com/lysenghong/Auto-SUNO-by-SENGHONG/main/app_core.cp312-win_amd64.pyd",
-    "auto_update.cp312-win_amd64.pyd": "https://raw.githubusercontent.com/lysenghong/Auto-SUNO-by-SENGHONG/main/auto_update.cp312-win_amd64.pyd",
-    "license.cp312-win_amd64.pyd": "https://raw.githubusercontent.com/lysenghong/Auto-SUNO-by-SENGHONG/main/license.cp312-win_amd64.pyd"
+    "app_core.cp312-win_amd64.pyd": "https://github.com/lysenghong/Auto-SUNO-by-SENGHONG/releases/latest/download/app_core.cp312-win_amd64.pyd",
+    "auto_distrokid.cp312-win_amd64.pyd": "https://github.com/lysenghong/Auto-SUNO-by-SENGHONG/releases/latest/download/auto_distrokid.cp312-win_amd64.pyd",
+    "auto_update.cp312-win_amd64.pyd": "https://github.com/lysenghong/Auto-SUNO-by-SENGHONG/releases/latest/download/auto_update.cp312-win_amd64.pyd",
+    "bypassai.cp312-win_amd64.pyd": "https://github.com/lysenghong/Auto-SUNO-by-SENGHONG/releases/latest/download/bypassai.cp312-win_amd64.pyd",
+    "chatgpt_cover.cp312-win_amd64.pyd": "https://github.com/lysenghong/Auto-SUNO-by-SENGHONG/releases/latest/download/chatgpt_cover.cp312-win_amd64.pyd",
+    "google_flow_cover.cp312-win_amd64.pyd": "https://github.com/lysenghong/Auto-SUNO-by-SENGHONG/releases/latest/download/google_flow_cover.cp312-win_amd64.pyd",
+    "license.cp312-win_amd64.pyd": "https://github.com/lysenghong/Auto-SUNO-by-SENGHONG/releases/latest/download/license.cp312-win_amd64.pyd",
+    "master.cp312-win_amd64.pyd": "https://github.com/lysenghong/Auto-SUNO-by-SENGHONG/releases/latest/download/master.cp312-win_amd64.pyd"
   },
-  "lib_urls": {
-    "pyperclip.zip": "https://raw.github.../pyperclip.zip"
-  }
+  "lib_urls": {}
 }
-
